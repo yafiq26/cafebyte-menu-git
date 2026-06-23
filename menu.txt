@@ -6,6 +6,10 @@ Main Menu:
 - Mee Goreng
 
 Drinks Menu:
--Iced Lemon Tea
--Kopi O 
--Milo Ais
+- Iced Lemon Tea
+- Kopi O 
+- Milo Ais
+
+Dessert Menu:
+- Brownies
+- Cheese Tart
